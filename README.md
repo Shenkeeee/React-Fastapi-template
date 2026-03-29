@@ -17,6 +17,7 @@ This is a template with React and Fastapi with basic communication.
   - `cd backend`
   - On first install:
     - create virtual env for packages: `python -m venv .venv`.
+    - activate env (see below)
     - if you have a `requirements.txt` with the needed dependencies, run `pip install -r requirements.txt` to install them. :)
     - download required packages with `pip install fastapi uvicorn` (and everything else that comes up at runtime)
   - Then activate venv: for bash terminal: `source ./.venv/Scripts/activate`, for powershell terminal: `.venv\Scripts\Activate.ps1`
